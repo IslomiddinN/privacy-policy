@@ -1,0 +1,13 @@
+{
+  "name": "tajfix",
+  "version": "1.0.0",
+  "description": "Мобильный маркетплейс услуг для Таджикистана. Клиент оставляет заявку → админ назначает мастера → мастер выполняет → оплата наличными по факту.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,46 @@
+# Supabase config. Если CLI ругнётся на версию формата — выполни `npx supabase init`
+# в чистой папке и перенеси сюда блоки project_id/[functions]; миграции уже совместимы.
+
+project_id = "tajfix"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[db.pooler]
+enabled = false
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[storage]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000", "tajfix://"]
+jwt_expiry = 3600
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+# Для MVP подтверждение email выключено (быстрый онбординг). Включи на проде.
+enable_confirmations = false
+
+# DB Webhook дёргает функцию без пользовательского JWT — проверяем WEBHOOK_SECRET внутри.
+[functions.notify-on-order-change]
+verify_jwt = false

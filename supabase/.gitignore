@@ -1,0 +1,7 @@
+# Supabase CLI
+.branches
+.temp
+.env
+
+# Локальные секреты функций
+functions/**/.env

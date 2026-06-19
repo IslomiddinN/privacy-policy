@@ -1,0 +1,22 @@
+# Корневой .gitignore (у mobile/ и admin/ есть свои).
+node_modules/
+
+# Секреты окружения — НИКОГДА не коммитим
+.env
+.env.local
+.env.*.local
+mobile/.env
+admin/.env.local
+supabase/.env
+supabase/functions/**/.env
+
+# Сервис-аккаунты / ключи
+*service-account*.json
+*.pem
+
+# Сборки/кеши
+.next/
+mobile/.expo/
+dist/
+*.log
+.DS_Store
